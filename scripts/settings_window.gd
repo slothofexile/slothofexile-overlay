@@ -1,6 +1,5 @@
 extends Window
 
-# signals emitted when the user clicks Save, Cancel, etc...
 signal save_requested(new_settings, log_changed)
 signal preview_changed(key, value)
 signal reset_requested()
@@ -40,7 +39,7 @@ func _ready() -> void:
 	log_mode_option.item_selected.connect(_on_log_mode_selected)
 	log_path_edit.text_changed.connect(func(t): log_path_edit.tooltip_text = t)
 
-	# connections for dynamic updates
+	# connections to overlay_main for dynamic updates 
 	offset_x_spinbox.value_changed.connect(func(v): preview_changed.emit("offset_x", v))
 	offset_y_spinbox.value_changed.connect(func(v): preview_changed.emit("offset_y", v))
 	rotation_speed_spinbox.value_changed.connect(func(v): preview_changed.emit("rotation_speed", v))
@@ -51,7 +50,10 @@ func _ready() -> void:
 func populate_ui(data: Dictionary) -> void:
 	_set_signals_blocked(true)
 	offset_x_spinbox.value = data.get("offset_x", 0.0)
-	offset_y_spinbox.value = data.get("offset_y", -75.0)
+	
+	# -50 offset for 3.30
+	offset_y_spinbox.value = data.get("offset_y", -50.0)
+	# offset_y_spinbox.value = data.get("offset_y", -75.0)
 	rotation_speed_spinbox.value = data.get("rotation_speed", 20.0)
 	max_fps_spinbox.value = data.get("max_fps", 60.0)
 	wave_motion_checkbox.button_pressed = data.get("wave_motion", true)

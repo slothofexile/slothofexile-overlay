@@ -9,7 +9,6 @@ signal settings_changed
 var tray_menu: PopupMenu
 var tray_icon: StatusIndicator
 
-# reference to the instantiated SettingsWindow scene
 const SETTINGS_WINDOW_SCENE = preload("res://scenes/settingswindow.tscn")
 var settings_window: Window
 
@@ -26,10 +25,13 @@ const CONFIG_PATH: String = "user://overlay_settings.ini"
 # shouldn't ever need to touch X offset unless/until shifting left/right is ever implemented which I probably never will
 const DEFAULT_OFFSET_X: float = 0.0
 
-# on my 1920x1080, -75 Y offset looks ok with a hiero char
+# on my 1920x1080, -75 Y offset looks ok with a hiero
 # will probably need to change it to a function of screensize for other resolutions
 # and/or for smaller chars like... the ranger? IDK, I don't play rangers.
-const DEFAULT_OFFSET_Y: float = -75.0
+##### const DEFAULT_OFFSET_Y: float = -75.0
+
+# -50 offset for 3.30
+const DEFAULT_OFFSET_Y: float = -50.0
 
 # mouse tracking/rotation speed
 # eyeballing -- 20 seems to work ok, 10 too slow for me
@@ -74,7 +76,7 @@ func _setup_tray() -> void:
 	tray_icon = StatusIndicator.new()
 	tray_icon.name = "StatusIndicator"
 	tray_icon.tooltip = "Overlay Settings"
-	tray_icon.icon = preload("res://icon.svg") 
+	tray_icon.icon = preload("res://assets/slothofexile icon.png") 
 	add_child(tray_icon)
 	
 	_assign_tray_menu.call_deferred()
