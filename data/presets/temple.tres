@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cfme4u3g2i7u5"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_grwaj"]
+
+[resource]
+script = ExtResource("1_grwaj")
+preset_name = "Temple"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-22, 0, 0)
+light_color = Color(0.8232108, 0.76148534, 0.7308891, 1)
+light_energy = 1.05
+shadow_blur = 7.5
+ambient_color = Color(0.21960784, 0.17254902, 0.15294118, 1)
+ambient_energy = 2.0
+shadow_opacity = 0.67
+shadow_tint = Color(0, 0, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

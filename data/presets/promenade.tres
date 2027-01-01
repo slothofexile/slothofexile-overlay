@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://r4rj14eyw4mr"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_u2xui"]
+
+[resource]
+script = ExtResource("1_u2xui")
+preset_name = "Promenade"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-22, 0, 0)
+light_color = Color(0.78431374, 0.8901961, 0.9411765, 1)
+light_energy = 0.3
+shadow_blur = 5.0
+ambient_color = Color(0.78431374, 0.8901961, 0.9411765, 1)
+ambient_energy = 0.13
+shadow_opacity = 0.47
+shadow_tint = Color(0.05490196, 0.08627451, 0.09803922, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cd6e4dncq508l"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_jsqv2"]
+
+[resource]
+script = ExtResource("1_jsqv2")
+preset_name = "Desert Spring"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-27, 115, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.6
+ambient_color = Color(1, 0.78834313, 0.4254721, 1)
+ambient_energy = 0.2
+shadow_tint = Color(0.08765019, 0.08764971, 0.096991934, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

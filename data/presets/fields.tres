@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cx32njj2ipx0k"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_qraw2"]
+
+[resource]
+script = ExtResource("1_qraw2")
+preset_name = "Fields"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-22, 285, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.45
+ambient_color = Color(1, 0.9529412, 0.8784314, 1)
+ambient_energy = 0.1
+shadow_tint = Color(0.16675255, 0.18898728, 0.18898755, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

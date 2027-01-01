@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cgvbr0lau5ce"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_he4ty"]
+
+[resource]
+script = ExtResource("1_he4ty")
+preset_name = "Scriptorium"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-27, -10, 0)
+light_color = Color(0.6952393, 0.727804, 0.7359691, 1)
+light_energy = 1.0
+shadow_blur = 7.5
+ambient_color = Color(0.12916854, 0.14364582, 0.14726514, 1)
+ambient_energy = 1.0
+shadow_opacity = 0.47
+shadow_tint = Color(0, 0, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

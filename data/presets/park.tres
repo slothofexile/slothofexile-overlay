@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://dcm7idnjjkjqu"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_o20ht"]
+
+[resource]
+script = ExtResource("1_o20ht")
+preset_name = "Park"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-32, 200, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.4
+ambient_color = Color(1, 0.9529412, 0.8784314, 1)
+ambient_energy = 0.25
+shadow_opacity = 0.45
+shadow_tint = Color(0.15294118, 0.11764706, 0.07450981, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

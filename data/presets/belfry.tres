@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://covaacwo4ofyq"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_dnxl7"]
+
+[resource]
+script = ExtResource("1_dnxl7")
+preset_name = "Belfry"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-37, 90, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.6
+ambient_color = Color(0.28235295, 0.3254902, 0.15686275, 1)
+ambient_energy = 0.8
+shadow_opacity = 0.45
+shadow_tint = Color(0.05490196, 0.078431375, 0.08627451, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://duypc3i7a287r"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_fsd3h"]
+
+[resource]
+script = ExtResource("1_fsd3h")
+preset_name = "Mud Geyser"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-70, 5, 0)
+light_color = Color(0.7938376, 0.99476224, 0.71073574, 1)
+light_energy = 0.95
+shadow_blur = 5.0
+ambient_color = Color(0.49803922, 0.9372549, 0.24705882, 1)
+ambient_energy = 0.05
+shadow_opacity = 0.25
+shadow_tint = Color(0, 0.07058824, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

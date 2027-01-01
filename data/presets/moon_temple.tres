@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://dn8r77y2wyg30"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_f1kdf"]
+
+[resource]
+script = ExtResource("1_f1kdf")
+preset_name = "Moon Temple"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-32, -15, 0)
+light_color = Color(0.7457345, 0.8456327, 0.9302957, 1)
+light_energy = 0.6
+shadow_blur = 7.5
+ambient_color = Color(0.41568628, 0.627451, 0.8039216, 1)
+ambient_energy = 0.5
+shadow_opacity = 0.82
+shadow_tint = Color(0, 0, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

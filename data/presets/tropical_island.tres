@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cuyb68c5q0wfl"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_in4q1"]
+
+[resource]
+script = ExtResource("1_in4q1")
+preset_name = "Tropical Island"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-27, 75, 0)
+light_color = Color(0.99999946, 0.9885046, 0.827654, 1)
+light_energy = 0.75
+shadow_blur = 0.75
+ambient_color = Color(0.654902, 0.85882354, 0, 1)
+ambient_energy = 0.075
+shadow_tint = Color(0, 0.05882353, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

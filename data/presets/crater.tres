@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://c616ty2fg0sh5"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_ix874"]
+
+[resource]
+script = ExtResource("1_ix874")
+preset_name = "Crater"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-20, -50, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.5
+shadow_blur = 1.0
+ambient_color = Color(0.1764706, 0.0627451, 0.03529412, 1)
+ambient_energy = 4.0
+shadow_opacity = 0.77
+shadow_tint = Color(0.09803922, 0.09019608, 0.1254902, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

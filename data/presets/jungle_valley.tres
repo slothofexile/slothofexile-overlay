@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://cntl7nwnvv6u7"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_1isok"]
+
+[resource]
+script = ExtResource("1_1isok")
+preset_name = "Jungle Valley"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-37, 65, 0)
+light_color = Color(0.99999946, 0.9885046, 0.827654, 1)
+light_energy = 0.75
+shadow_blur = 0.75
+ambient_color = Color(0.654902, 0.85882354, 0, 1)
+ambient_energy = 0.075
+shadow_opacity = 0.4
+shadow_tint = Color(0, 0.05882353, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"
