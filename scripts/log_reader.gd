@@ -1,6 +1,6 @@
 extends Node
 
-# out of all the scripts, this one should have the most error handling built around it
+# out of all the scripts, this one should have the most error handling built in and around it
 # but really don't quite have the time yet to do that
 # so all this is very liberal with assumptions for now
 
@@ -53,7 +53,7 @@ func _get_log_path() -> void:
 		else:
 			current_log_path = config.get_value("Settings", "log_path_custom", "")
 	else:
-		# ini does not exist (as on 1st run or if ini deleted), check default paths in order
+		# ini does not exist (like on 1st run or if ini deleted), check default paths in order
 		if FileAccess.file_exists(DEFAULT_PATH_STANDALONE):
 			current_log_path = DEFAULT_PATH_STANDALONE
 		elif FileAccess.file_exists(DEFAULT_PATH_STEAM):
@@ -83,11 +83,12 @@ func _on_poll_timer_timeout() -> void:
 		_parse_new_log_data(new_data)
 		
 	# if the user deleted or cleared the log file while running, reset the offset
-	# case shouldn't happen often, but it can happen
+	# this case shouldn't happen often, but it can happen
+	# I've cleared logs myself while playing, many times
 	elif current_size < last_file_size:
 		last_file_size = current_size
 		
-	# supposedly Windows is good with file read concurrency
+	# Windows is supposedly good with file read concurrency
 	# but better be safe by closing every time
 	file.close()
 
@@ -96,13 +97,12 @@ func _parse_new_log_data(data: String) -> void:
 	
 	# loop backwards through the chunk (from newest to oldest)
 	# assuming that there can be more than one area entered in between polling intervals
-	# we don't care about any other area except the one we're in NOW
+	# we shouldn't care about any other area except the one we're in NOW
 	for i in range(lines.size() - 1, -1, -1):
 		var result = zone_regex.search(lines[i])
 		if result:
 			# get_string(1) returns the area name
 			var area_name = result.get_string(1)
-			# ##### print("DEBUG AREA ENTERED: ", area_name)
 			area_entered.emit(area_name)
 			# ignore all older lines in this chunk
 			break

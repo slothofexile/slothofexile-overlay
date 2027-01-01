@@ -1,6 +1,6 @@
-# this file is 100% AI boilerplate except for 3 lines
+# this file is 100% AI boilerplate except for 2 functions I added later on
 
-# I asked for a quick way to bind keystrokes to change lighting and shadow settings
+# I originally asked for a quick way to bind keystrokes to change lighting and shadow settings
 # on the fly to help me eyeball values for the area presets
 
 # functional, but AI put some wierd/unecessary/hallucinated logic though, like:
@@ -26,13 +26,13 @@ extends Node
 @export var world_environment: WorldEnvironment
 @export var shadow_plane: GeometryInstance3D
 @export var area_manager: Node
-@export var target_preset_name: String = "Reef"
+@export var target_preset_name: String = "Karui Shores"
 
-@export_category("Tuning Step Amounts")
+@export_category("Tuning Step Increments")
 @export var angle_step_degrees: float = 5.0
 @export var energy_step: float = 0.05
 @export var opacity_step: float = 0.05
-
+@export var blur_step: float = 0.05
 
 # added func to disable hotkeys for release versions
 # supposedly, best practice is to manually unbind AreaManager before compiling release
@@ -151,11 +151,11 @@ func _unhandled_input(event: InputEvent) -> void:
 	# ----------------------------------------------------
 	if directional_light:
 		if key == KEY_INSERT:
-			directional_light.shadow_blur += 0.05
+			directional_light.shadow_blur += blur_step
 			print("[PresetTuner] Shadow Blur: %.2f" % directional_light.shadow_blur)
 			handled = true
 		elif key == KEY_DELETE:
-			directional_light.shadow_blur = maxf(0.0, directional_light.shadow_blur - 0.05)
+			directional_light.shadow_blur = maxf(0.0, directional_light.shadow_blur - blur_step)
 			print("[PresetTuner] Shadow Blur: %.2f" % directional_light.shadow_blur)
 			handled = true
 

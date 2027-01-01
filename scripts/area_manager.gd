@@ -1,7 +1,3 @@
-# told AI to add debug output scaffolding all over
-# why doesn't Godot have watch variables? ;(
-# Remote view is not a direct substitute
-
 class_name AreaManager
 extends Node
 
@@ -18,14 +14,12 @@ signal preset_changed(preset_name: String)
 @export var shadow_plane: GeometryInstance3D
 @export var log_reader: Node
 
-# drag/drop .tres files into this array in the inspector
-# @export var presets: Array[AreaPreset] = []
 
 # I just use this to more easily make area presets 
 # (loading an area without needing to read log file)
 # but this is almost immediately overwritten by the 1st town loading when in-game
 ## @export var default_preset_name: String = "Karui Shores"
-@export var default_preset_name: String = "Karui Shores"
+@export var default_preset_name: String = "Waste Pool"
 
 
 var preset_map: Dictionary = {}
@@ -82,8 +76,8 @@ func apply_preset(preset_name: String) -> void:
 		push_warning("[AreaManager] Area preset '%s' not found! Registered keys: %s" % [preset_name, preset_map.keys()])
 		
 		# just so a missing preset doesn't crash the whole thing
-		# setting the default as Karui Shores which I think 95% of player's starting town by endgame
-		# though I do wish GGG could just set our HO as the starting town like players have been asking for
+		# setting the default as Karui Shores which I think should be 95% of players' starting town by endgame
+		# though I do wish GGG could just set our HO as the starting town like players have been asking for years
 		preset_name = "Karui Shores"
 		
 		# if even the fallback is missing (e.g. presets failed to load in an export) there is nothing to apply

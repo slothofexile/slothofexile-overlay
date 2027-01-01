@@ -10,7 +10,7 @@ extends Resource
 # or users' saved choice stops matching
 @export var id: StringName = &""
 # what a future settings dropdown would show
-# will probably build that feature when 3.31 rolls around
+# will probably build that feature when 3.31 rolls around... maybe
 @export var display_name: String = ""
 
 

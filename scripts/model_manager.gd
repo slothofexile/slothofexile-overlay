@@ -6,6 +6,7 @@ extends Node
 
 @export var model_slot: Node3D
 
+# future me >> 
 # drag the ModelProfile .tres files in here, one per model
 @export var profiles: Array[ModelProfile] = []
 

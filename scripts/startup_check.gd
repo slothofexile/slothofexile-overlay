@@ -3,7 +3,7 @@
 
 # originally put the checks in overlay_main.gd > ready()
 # but it turns out that ready() can't run if dll is missing
-# this .gd is run as an autoload in Project Settings to get around that limitation
+# so this .gd is run as an autoload in Project Settings to get around that limitation
 
 extends Node
 
