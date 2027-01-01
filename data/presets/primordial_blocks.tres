@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://c87u07wyyb0ef"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_lamc4"]
+
+[resource]
+script = ExtResource("1_lamc4")
+preset_name = "Primordial Blocks"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-22, -115, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.25
+shadow_blur = 1.0
+ambient_color = Color(0.2784314, 0.5176471, 0.42352942, 1)
+ambient_energy = 0.35
+shadow_opacity = 0.14
+shadow_tint = Color(0, 0, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

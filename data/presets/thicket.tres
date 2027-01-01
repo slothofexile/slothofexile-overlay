@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://c2vkrywbdbgnb"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_6wqto"]
+
+[resource]
+script = ExtResource("1_6wqto")
+preset_name = "Thicket"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-32, -10, 0)
+light_color = Color(0.824179, 0.9332212, 0.739265, 1)
+light_energy = 0.5
+shadow_blur = 7.5
+ambient_color = Color(0.15686275, 0.19215687, 0.10980392, 1)
+ambient_energy = 0.0
+shadow_opacity = 0.82
+shadow_tint = Color(0, 0, 0, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

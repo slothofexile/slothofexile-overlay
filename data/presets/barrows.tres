@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://duotd24kijptc"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_a2st5"]
+
+[resource]
+script = ExtResource("1_a2st5")
+preset_name = "Barrows"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-42, 105, 0)
+light_color = Color(0.99999946, 0.9885046, 0.827654, 1)
+light_energy = 0.6
+shadow_blur = 0.75
+ambient_color = Color(0.9254902, 0.85882354, 0.54901963, 1)
+ambient_energy = 0.075
+shadow_opacity = 0.45
+shadow_tint = Color(0.019607844, 0.07058824, 0.019607844, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

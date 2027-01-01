@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://l4oui0guceeq"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_4a6rn"]
+
+[resource]
+script = ExtResource("1_4a6rn")
+preset_name = "Iceberg"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-32, 220, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.7
+shadow_blur = 1.0
+ambient_color = Color(0.49911195, 0.61968344, 0.7417972, 1)
+ambient_energy = 0.5
+shadow_opacity = 0.35
+shadow_tint = Color(0.1231095, 0.10740551, 0.13881351, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="AreaPreset" format=3 uid="uid://16x672e3iltm"]
+
+[ext_resource type="Script" uid="uid://ctwl5000i8dfu" path="res://data/area_preset.gd" id="1_3udg5"]
+
+[resource]
+script = ExtResource("1_3udg5")
+preset_name = "Mineral Pools"
+camera_position = Vector3(0, 10, 5.5)
+camera_rotation_degrees = Vector3(-60, 0, 0)
+light_rotation_degrees = Vector3(-27, 195, 0)
+light_color = Color(1, 0.9529412, 0.8784314, 1)
+light_energy = 0.55
+ambient_color = Color(1, 0.9529412, 0.8784314, 1)
+ambient_energy = 0.15
+shadow_opacity = 0.3
+shadow_tint = Color(0.10314038, 0.11417278, 0.11141575, 1)
+metadata/_custom_type_script = "uid://ctwl5000i8dfu"
