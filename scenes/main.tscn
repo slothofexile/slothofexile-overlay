@@ -1,25 +1,19 @@
 [gd_scene format=3 uid="uid://dpjjyhab6ponh"]
 
 [ext_resource type="Script" uid="uid://cj017cqo85fcp" path="res://scripts/overlay_main.gd" id="1_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://c00jp4yujh2jn" path="res://assets/models/cheems 3.29/cheems v3.28.3 eyepatch + boat + cheems + hat + pole + flag joined v2.glb" id="2_h2yge"]
-[ext_resource type="Texture2D" uid="uid://dwcoa6svmghc6" path="res://assets/models/cheems 3.29/cheems v3.28_Old_Rowboat_UVMap_color.png" id="3_lquwl"]
-[ext_resource type="Texture2D" uid="uid://dc5ui6dl17g4" path="res://assets/models/cheems 3.29/cheems v3.28_Old_Rowboat_UVMap_rough.png" id="4_7mycd"]
 [ext_resource type="Shader" uid="uid://bct4iwn2at6fj" path="res://shaders/shadowcatcher.gdshader" id="5_272bh"]
 [ext_resource type="Script" uid="uid://bt2ltompsmaxf" path="res://scripts/area_manager.gd" id="6_5vw27"]
+[ext_resource type="Script" uid="uid://bovqb4cl47x8c" path="res://scripts/model_manager.gd" id="8_tipki"]
 [ext_resource type="Script" uid="uid://826mph7oo61y" path="res://scripts/settings_manager.gd" id="9_85g3d"]
+[ext_resource type="Script" uid="uid://bctg1pksl2ayx" path="res://scripts/model_profile.gd" id="9_choun"]
 [ext_resource type="Script" uid="uid://b1rhnval0cixl" path="res://scripts/log_reader.gd" id="10_choun"]
+[ext_resource type="Resource" uid="uid://dank0mow6w4oa" path="res://assets/models/cheems 3.30/3_30_model_profile.tres" id="10_ya4ey"]
 [ext_resource type="Script" uid="uid://dpvpnfykn06qy" path="res://scripts/version_checker.gd" id="11_ya4ey"]
 [ext_resource type="Script" uid="uid://c1sui2ifykxe" path="res://scripts/preset_tuner.gd" id="12_eb6dy"]
 
 [sub_resource type="Environment" id="Environment_cmnmv"]
 ambient_light_source = 2
 ambient_light_color = Color(0.9428228, 0.94282264, 0.94282264, 1)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_h2yge"]
-cull_mode = 2
-albedo_color = Color(0.6214008, 0.53267705, 0.48558897, 1)
-albedo_texture = ExtResource("3_lquwl")
-roughness_texture = ExtResource("4_7mycd")
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tipki"]
 render_priority = 0
@@ -50,37 +44,23 @@ light_color = Color(1, 0.95686275, 0.8980392, 1)
 light_energy = 1.05
 shadow_enabled = true
 
-[node name="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2" parent="." unique_id=1589565584 instance=ExtResource("2_h2yge")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.027126282, -0.00029182434, -0.013643503)
+[node name="ModelRoot" type="Node3D" parent="." unique_id=1032545257]
 
-[node name="Sketchfab_model" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2" index="0" unique_id=1009451864]
-transform = Transform3D(-1, 1.5099579e-07, 6.6002357e-15, 0, -4.3711385e-08, 0.99999994, 1.509958e-07, 0.99999994, 4.3711385e-08, 0, 0, 0)
+[node name="ModelSlot" type="Node3D" parent="ModelRoot" unique_id=604551741]
 
-[node name="rowboat" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2" index="2" unique_id=2049322106]
-material_override = SubResource("StandardMaterial3D_h2yge")
-
-[node name="0" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2/rowboat" index="0" unique_id=1352649061]
-blend_shapes/target_0 = 1.0
-
-[node name="PoleTip" type="Marker3D" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2/rowboat/cheems?/fishing_rod_0" parent_id_path=PackedInt32Array(1589565584, 613654485) index="0" unique_id=195025742]
-transform = Transform3D(1, -2.9802322e-08, 0, -2.9802322e-08, 1.0000006, 1.4901161e-07, -2.9802322e-08, 1.4901161e-07, 1.0000005, -0.042305604, 0.051724404, 2.0113864)
-
-[node name="Plane" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2" index="6" unique_id=1758271119]
+[node name="ShadowPlane" type="MeshInstance3D" parent="ModelRoot" unique_id=1124909511]
 transform = Transform3D(19.62206, 0, 0, 0, 19.62206, 0, 0, 0, 19.62206, -0.425, -0.2, 1.343)
 material_override = SubResource("ShaderMaterial_tipki")
 mesh = SubResource("PlaneMesh_85g3d")
 surface_material_override/0 = SubResource("StandardMaterial3D_tipki")
 
-[node name="AnimationPlayer" parent="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2" index="7" unique_id=1278182260]
-autoplay = &"flag|Action"
-speed_scale = 0.25
-
-[node name="AreaManager" type="Node" parent="." unique_id=1203549999 node_paths=PackedStringArray("camera", "directional_light", "world_environment", "shadow_plane", "log_reader")]
+[node name="AreaManager" type="Node" parent="." unique_id=1203549999 node_paths=PackedStringArray("overlay_main", "camera", "directional_light", "world_environment", "shadow_plane", "log_reader")]
 script = ExtResource("6_5vw27")
+overlay_main = NodePath("..")
 camera = NodePath("../Camera3D")
 directional_light = NodePath("../DirectionalLight3D")
 world_environment = NodePath("../WorldEnvironment")
-shadow_plane = NodePath("../cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2/Plane")
+shadow_plane = NodePath("../ModelRoot/ShadowPlane")
 log_reader = NodePath("../LogReader")
 
 [node name="SettingsManager" type="Node" parent="." unique_id=1250105236]
@@ -98,8 +78,11 @@ script = ExtResource("12_eb6dy")
 camera = NodePath("../Camera3D")
 directional_light = NodePath("../DirectionalLight3D")
 world_environment = NodePath("../WorldEnvironment")
-shadow_plane = NodePath("../cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2/Plane")
+shadow_plane = NodePath("../ModelRoot/ShadowPlane")
 area_manager = NodePath("../AreaManager")
 metadata/_custom_type_script = "uid://c1sui2ifykxe"
 
-[editable path="cheems v3_28_3 eyepatch + boat + cheems + hat + pole + flag joined v2"]
+[node name="ModelManager" type="Node" parent="." unique_id=1690619266 node_paths=PackedStringArray("model_slot")]
+script = ExtResource("8_tipki")
+model_slot = NodePath("../ModelRoot/ModelSlot")
+profiles = Array[ExtResource("9_choun")]([ExtResource("10_ya4ey")])
